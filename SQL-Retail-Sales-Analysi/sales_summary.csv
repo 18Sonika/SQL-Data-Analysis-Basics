@@ -1,0 +1,62 @@
+CREATE DATABASE  IF NOT EXISTS `sales_db` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+USE `sales_db`;
+-- MySQL dump 10.13  Distrib 8.0.45, for Win64 (x86_64)
+--
+-- Host: localhost    Database: sales_db
+-- ------------------------------------------------------
+-- Server version	8.0.44
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `sales`
+--
+
+DROP TABLE IF EXISTS `sales`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `sales` (
+  `order_date` date DEFAULT NULL,
+  `order_id` varchar(20) DEFAULT NULL,
+  `product` varchar(100) DEFAULT NULL,
+  `category` varchar(50) DEFAULT NULL,
+  `sub_category` varchar(50) DEFAULT NULL,
+  `quantity` int DEFAULT NULL,
+  `unit_price` decimal(10,2) DEFAULT NULL,
+  `region` varchar(50) DEFAULT NULL,
+  `city` varchar(50) DEFAULT NULL,
+  `payment_method` varchar(50) DEFAULT NULL,
+  `customer_age` int DEFAULT NULL,
+  `customer_type` varchar(50) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `sales`
+--
+
+LOCK TABLES `sales` WRITE;
+/*!40000 ALTER TABLE `sales` DISABLE KEYS */;
+INSERT INTO `sales` VALUES ('2024-01-01','ORD001','Laptop','Electronics','Computers',2,55000.00,'North','Delhi','UPI',28,'New'),('2024-01-01','ORD002','Mouse','Accessories','Input Devices',5,500.00,'West','Mumbai','Credit Card',34,'Returning'),('2024-01-02','ORD003','Keyboard','Accessories','Input Devices',3,800.00,'South','Bangalore','Debit Card',22,'New'),('2024-01-02','ORD004','Headphones','Electronics','Audio',4,1500.00,'East','Kolkata','UPI',19,'Returning'),('2024-01-03','ORD005','Laptop','Electronics','Computers',1,56000.00,'South','Chennai','Credit Card',45,'New'),('2024-01-03','ORD006','Office Chair','Furniture','Seating',2,4000.00,'North','Delhi','Cash',39,'Returning'),('2024-01-04','ORD007','Office Desk','Furniture','Tables',1,12000.00,'West','Pune','Debit Card',30,'New'),('2024-01-04','ORD008','Mouse','Accessories','Input Devices',6,550.00,'East','Patna','UPI',23,'Returning'),('2024-01-05','ORD009','Keyboard','Accessories','Input Devices',2,900.00,'North','Delhi','Credit Card',50,'New'),('2024-01-05','ORD010','Headphones','Electronics','Audio',3,1600.00,'West','Mumbai','Cash',27,'Returning'),('2024-01-06','ORD011','Laptop','Electronics','Computers',1,57000.00,'East','Guwahati','UPI',33,'Returning'),('2024-01-06','ORD012','Office Chair','Furniture','Seating',3,4200.00,'South','Hyderabad','Credit Card',29,'New'),('2024-01-07','ORD013','Office Desk','Furniture','Tables',1,11500.00,'North','Delhi','UPI',41,'Returning'),('2024-01-07','ORD014','Mouse','Accessories','Input Devices',4,600.00,'South','Bangalore','Debit Card',24,'New'),('2024-01-08','ORD015','Laptop','Electronics','Computers',3,54000.00,'West','Pune','Cash',37,'Returning'),('2024-01-08','ORD016','Headphones','Electronics','Audio',5,1550.00,'North','Delhi','Credit Card',31,'New'),('2024-01-09','ORD017','Printer','Electronics','Office Equipment',2,12000.00,'East','Kolkata','UPI',44,'Returning'),('2024-01-09','ORD018','Ink Cartridge','Accessories','Printer Supplies',6,800.00,'South','Chennai','Debit Card',26,'New'),('2024-01-10','ORD019','Monitor','Electronics','Displays',2,15000.00,'North','Delhi','Credit Card',38,'Returning'),('2024-01-10','ORD020','Mousepad','Accessories','Input Devices',10,250.00,'West','Mumbai','Cash',21,'New'),('2024-01-11','ORD021','Laptop Stand','Accessories','Office Supplies',4,900.00,'East','Bhubaneswar','UPI',42,'Returning'),('2024-01-11','ORD022','Keyboard','Accessories','Input Devices',3,850.00,'South','Bangalore','Debit Card',29,'New'),('2024-01-12','ORD023','Router','Electronics','Networking',2,2500.00,'North','Delhi','Credit Card',35,'Returning'),('2024-01-12','ORD024','Headphones','Electronics','Audio',4,1700.00,'West','Mumbai','UPI',40,'New'),('2024-01-13','ORD025','Laptop','Electronics','Computers',1,59000.00,'South','Chennai','Cash',28,'Returning'),('2024-01-13','ORD026','Office Chair','Furniture','Seating',2,4300.00,'East','Ranchi','Credit Card',32,'New'),('2024-01-14','ORD027','Webcam','Electronics','Video',3,3200.00,'North','Delhi','UPI',36,'Returning'),('2024-01-14','ORD028','Projector','Electronics','Displays',1,45000.00,'South','Hyderabad','Credit Card',47,'New'),('2024-01-15','ORD029','Printer','Electronics','Office Equipment',1,13000.00,'West','Pune','Cash',30,'Returning'),('2024-01-15','ORD030','Desk Lamp','Accessories','Office Supplies',5,700.00,'East','Kolkata','UPI',25,'New');
+/*!40000 ALTER TABLE `sales` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2026-02-13 11:31:33
